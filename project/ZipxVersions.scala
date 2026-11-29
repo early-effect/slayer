@@ -18,7 +18,7 @@ object MyVersions extends ZipxVersions:
   val scalafmt    = Plugin("org.scalameta", "sbt-scalafmt", "2.6.2")
   val scalafix    = Plugin("ch.epfl.scala", "sbt-scalafix", "0.14.10")
   val scoverage   = Plugin("org.scoverage", "sbt-scoverage", "2.4.4")
-  val scalaNative = Plugin("org.scala-native", "sbt-scala-native", "0.5.12")
+  val scalaNative = Plugin("org.scala-native", "sbt-scala-native", "0.5.13")
 
   private def provided(lib: Lib): Lib = lib.copy(config = Some("provided"))
 
