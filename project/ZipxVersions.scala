@@ -8,7 +8,7 @@ object MyVersions extends ZipxVersions:
 
   val slayer = Ship("core", "0.3.0")
 
-  val zio        = Lib("dev.zio", "zio", "2.1.27")
+  val zio        = Lib("dev.zio", "zio", "2.1.28")
   val zioTest    = zio.mod("zio-test").test
   val zioTestSbt = zio.mod("zio-test-sbt").test
   // The compiler jar is JVM-only. Java cross keeps the `_3` artifact from picking up a Native suffix.
@@ -17,8 +17,8 @@ object MyVersions extends ZipxVersions:
 
   val scalafmt    = Plugin("org.scalameta", "sbt-scalafmt", "2.6.2")
   val scalafix    = Plugin("ch.epfl.scala", "sbt-scalafix", "0.14.10")
-  val scoverage   = Plugin("org.scoverage", "sbt-scoverage", "2.4.4")
-  val scalaNative = Plugin("org.scala-native", "sbt-scala-native", "0.5.12")
+  val scoverage   = Plugin("org.scoverage", "sbt-scoverage", "2.4.5")
+  val scalaNative = Plugin("org.scala-native", "sbt-scala-native", "0.5.13")
 
   private def provided(lib: Lib): Lib = lib.copy(config = Some("provided"))
 
